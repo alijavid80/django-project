@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<li>
+<a href="{% url 'waiting_comments' %}"> Waiting comments.</a>
+</li>
+<li>
+<a href="{% url 'waiting_articles_for_updates' %}"> Waiting articles for update.</a>
+</li>
+<li>
+<a href="{% url 'waiting_articles_for_delete' %}"> Waiting articles for delete.</a>
+</li>
+
+{% endblock %}

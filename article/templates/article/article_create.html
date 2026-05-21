@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+    <!-- Main Section -->
+
+    <main class="formPage my-xl">
+        <div class="content-box">
+            <div class="">
+                <!-- <a class="backButton" href="#"><i class="im im-angle-left"></i></a> -->
+                <form class="form" method="POST" enctype="multipart/form-data">
+                    {% csrf_token %}
+                    <div class="form-container">
+
+                        {% for field in form %}
+                        <!-- Input:Text -->
+                        <div class="input-box">
+                            <label for="formInput#text">{{ field.name }}</label>
+                            {{ field }}
+                        </div>
+                        {% endfor %}
+                        <input class="btn btn-primary" type="submit" value="Submit" />
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+{% endblock %}

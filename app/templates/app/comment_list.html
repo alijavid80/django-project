@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<a href="{% url 'comment_create' %}"> Create Comment.</a>
+
+<ul>
+
+    {% for comment in comments %}
+    <li>
+        <h1>Name: {{comment.username}}</h1><h2>Comment Subject: {{comment.subject}}</h2> <h3>Comment: {{comment.content}}</h3>
+    </li>
+
+    {%endfor%}
+
+</ul>
+
+{% endblock %}

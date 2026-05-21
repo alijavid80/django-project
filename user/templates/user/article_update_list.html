@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<ul>
+
+    {% for article in articles %}
+    <li>
+        Article Subject:<a href="{% url 'check_article_update' article.subject %}"> {{article.subject}}</a>
+    </li>
+
+    {%endfor%}
+
+</ul>
+
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <form action="" method="post" novalidate>
+        {% csrf_token %}
+        <div class="form-container">
+
+
+            {% for fm in form %}
+            <div class="input-box">
+                <label>{{fm.label}}</label>
+                <p>{{fm}} </p>
+            </div>
+        {% endfor %}
+            <input class="btn btn-dark" type="submit" value="Login">
+        </div>
+    </form>
+{% endblock %}

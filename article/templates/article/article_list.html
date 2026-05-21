@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<a href="{% url 'article_create' %}"> Create Article.</a>
+<p>{{ article.article_count }} articles have been created so far.</p>
+<ul>
+
+    {% for article in articles %}
+    <li>
+        Article Subject:<a href="{% url 'article' article.subject %}"> {{article.subject}}</a>
+    </li>
+
+    {%endfor%}
+
+</ul>
+
+{% endblock %}

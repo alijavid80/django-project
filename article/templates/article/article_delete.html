@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block content%}
+<form action="" method="POST">
+   {%csrf_token%}
+   <p>Are you sure you want to delete "{{article}}"?</p>
+   <input type="submit" value="confirm">
+</form>
+{%endblock%}

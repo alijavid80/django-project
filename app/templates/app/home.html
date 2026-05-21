@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<p>Hello {{user}}</p>
+<ul>
+<li><a href="{% url 'user' %}">Users</a></li>
+
+<li><a href="{% url 'articles' %}">Articles</a></li>
+
+<li><a href="{% url 'comments' %}">Comments</a></li>
+
+</ul>
+
+
+{% endblock %}

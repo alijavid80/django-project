@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<ul>
+
+    {% for comment in comments %}
+    <li>
+        <h1><a href="{% url 'check_comment' comment.id%}">Name: {{comment.username}}</a></h1><h2>Comment Subject: {{comment.subject}}</h2> <h3>Comment: {{comment.content}}</h3>
+    </li>
+
+    {%endfor%}
+
+</ul>
+
+{% endblock %}
